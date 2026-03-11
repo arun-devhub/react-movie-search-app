@@ -30,10 +30,10 @@ function App() {
 
       <button onClick={searchMovie}>Search</button>
 
-      <div>
+      <div className="movie-container">
         {movies && movies.map((m) => (
-          <div key={m.imdbID}>
-            <img src={m.Poster} alt={m.Title} width="150" />
+          <div className="movie-card" key={m.imdbID}>
+            <img src={m.Poster} alt={m.Title} />
             <h3>{m.Title}</h3>
             <p>{m.Year}</p>
           </div>
